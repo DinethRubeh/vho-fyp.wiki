@@ -6,9 +6,5 @@
 
 Research paper published on IEEE GUCON 2020:
 
-<img src="images/gucon1.PNG">
-<br>
-<img src="images/gucon2.PNG">
-<br>
-<img src="images/gucon3.PNG">
+![](images/gucon1.PNG)
 
